@@ -1,0 +1,48 @@
+.product-row {
+    border-bottom: 1px solid #efefef;
+}
+
+.product-row td {
+    padding: 15px;
+    color: #333;
+}
+
+.cell-id { font-weight: bold; text-align: center; }
+
+.cell-name a {
+    color: #4285f4;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.cell-name a:hover {
+    text-decoration: underline;
+}
+
+.cell-actions {
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+}
+
+.del-btn, .edit-btn {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    color: white;
+}
+
+.del-btn {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+
+.edit-btn {
+    background-color: #4285f4;
+    border-color: #357ae8;
+}
+
+.del-btn:hover { background-color: #c9302c; }
+.edit-btn:hover { background-color: #3367d6; }

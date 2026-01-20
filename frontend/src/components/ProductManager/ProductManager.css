@@ -1,0 +1,33 @@
+.product-manager {
+    max-width: 1000px;
+    margin: 2rem auto;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 0 10px;
+}
+
+.status-bar {
+    height: 10px;
+    background-color: #558b2f;
+    margin-bottom: 20px;
+}
+
+.action-bar {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.add-new-btn {
+    padding: 8px 16px;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.add-new-btn:hover {
+    background-color: #3367d6;
+}

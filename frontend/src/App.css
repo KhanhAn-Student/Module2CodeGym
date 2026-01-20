@@ -1,0 +1,18 @@
+:root {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+.App {
+  padding: 20px;
+}
